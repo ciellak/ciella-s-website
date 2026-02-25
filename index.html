@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eco-Stream Logistics | Sustainable Courier Solutions</title>
+<meta name="description" content="Eco-Stream Logistics provides zero-emission courier services with fast, reliable, and sustainable delivery solutions.">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">Eco-Stream Logistics</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav id="navMenu">
+      <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Delivering the Future Sustainably</h1>
+    <p>Zero-emission courier solutions designed for modern businesses.</p>
+    <a href="contact.html" class="btn">Request a Free Quote</a>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Why Choose Eco-Stream?</h2>
+
+    <div class="grid">
+      <div class="card fade glow">
+        <h3>⚡ 100% Electric Fleet</h3>
+        <p>Zero-emission deliveries reducing environmental impact.</p>
+      </div>
+
+      <div class="card fade glow">
+        <h3>🚚 98% On-Time Rate</h3>
+        <p>AI-optimized routes ensuring reliability and speed.</p>
+      </div>
+
+      <div class="card fade glow">
+        <h3>🌍 Community Focused</h3>
+        <p>Supporting sustainable growth in our community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <h2 class="section-title" style="color:white;">Our Impact</h2>
+    <div class="stats-grid">
+      <div>
+        <div class="stat counter" data-target="1500">0</div>
+        <div class="stat-label">Deliveries Completed</div>
+      </div>
+      <div>
+        <div class="stat counter" data-target="98">0</div>
+        <div class="stat-label">Customer Satisfaction %</div>
+      </div>
+      <div>
+        <div class="stat counter" data-target="12">0</div>
+        <div class="stat-label">Cities Covered</div>
+      </div>
+      <div>
+        <div class="stat">0</div>
+        <div class="stat-label">Carbon Emissions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Eco-Stream Logistics</strong></p>
+  <p>Clean. Green. Reliable.</p>
+  <p>Email: info@ecostreamlogistics.com</p>
+</footer>
+<script>
+/* Apple-style scroll reveal animation */
+
+function revealElements() {
+
+  const elements = document.querySelectorAll(
+    ".card, .service-card, section, .hero, .premium-content"
+  );
+
+  elements.forEach(element => {
+
+    const position = element.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+
+      element.classList.add("reveal-element");
+      setTimeout(() => {
+        element.classList.add("active");
+      }, 100);
+
+    }
+
+  });
+
+}
+
+window.addEventListener("scroll", revealElements);
+window.addEventListener("load", revealElements);
+</script>
+
+</body>
+</html>

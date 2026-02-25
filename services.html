@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Eco-Stream Logistics</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">Eco-Stream Logistics</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="premium-hero">
+  <div class="light-effect"></div>
+  <div class="premium-content">
+
+
+    <h1>Professional Delivery Solutions</h1>
+    <p>Efficient. Sustainable. Reliable.</p>
+  </div>
+</section>
+
+<section class="services-section">
+  <div class="container">
+    <h2 class="section-title">Our Core Services</h2>
+
+    <div class="services-grid">
+      <div class="service-card animate glow">
+        <div class="icon">🚚</div>
+        <h3>Same-Day Delivery</h3>
+        <p>Fast electric urban courier service.</p>
+      </div>
+
+      <div class="service-card animate glow">
+        <div class="icon">🏢</div>
+        <h3>Corporate Logistics</h3>
+        <p>Tailored business delivery solutions.</p>
+      </div>
+
+      <div class="service-card animate glow">
+        <div class="icon">⚡</div>
+        <h3>Express Eco Service</h3>
+        <p>Priority zero-emission shipping.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+<div class="container">
+<h2 class="section-title">Additional Benefits</h2>
+
+<div class="grid">
+<div class="card animate glow">
+<h3>Real-Time Tracking</h3>
+<p>Monitor deliveries live with smart tracking.</p>
+</div>
+
+<div class="card animate glow">
+<h3>Secure Handling</h3>
+<p>Professional packaging & safe transport.</p>
+</div>
+
+<div class="card animate glow">
+<h3>24/7 Support</h3>
+<p>Dedicated logistics specialists anytime.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Delivery Schedule Section -->
+<section class="schedule-section">
+  <div class="container">
+    <h2 class="section-title">Delivery Schedule</h2>
+
+    <div class="schedule-grid">
+
+      <div class="schedule-card animate glow">
+        <h3>🚚 Same-Day Delivery</h3>
+        <p class="time">Monday – Saturday</p>
+        <p class="hours">8:00 AM – 6:00 PM</p>
+        <span class="badge">Urban Areas Only</span>
+      </div>
+
+      <div class="schedule-card animate glow">
+        <h3>⚡ Express Eco Service</h3>
+        <p class="time">Monday – Sunday</p>
+        <p class="hours">6:00 AM – 10:00 PM</p>
+        <span class="badge">Priority Service</span>
+      </div>
+
+      <div class="schedule-card animate glow">
+        <h3>🏢 Corporate Logistics</h3>
+        <p class="time">Monday – Friday</p>
+        <p class="hours">24/7 Dedicated Fleet</p>
+        <span class="badge">Contract Clients</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer>
+<p><strong>Eco-Stream Logistics</strong></p>
+<p>Sustainable Delivery Solutions</p>
+</footer>
+<script>
+/* Apple-style scroll reveal animation */
+
+function revealElements() {
+
+  const elements = document.querySelectorAll(
+    ".card, .service-card, section, .hero, .premium-content"
+  );
+
+  elements.forEach(element => {
+
+    const position = element.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+
+      element.classList.add("reveal-element");
+      setTimeout(() => {
+        element.classList.add("active");
+      }, 100);
+
+    }
+
+  });
+
+}
+
+window.addEventListener("scroll", revealElements);
+window.addEventListener("load", revealElements);
+</script>
+
+</body>
+</html>

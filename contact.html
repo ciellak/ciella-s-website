@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Eco-Stream Logistics</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">Eco-Stream Logistics</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section style="margin-top:100px;">
+<div class="container">
+<h2 class="section-title">Request a Quote</h2>
+
+<div class="grid">
+<div class="card animate"><h3>Office</h3><p>Kigali, Rwanda</p></div>
+<div class="card animate"><h3>Email</h3><p>info@ecostreamlogistics.com</p></div>
+<div class="card animate"><h3>Response Time</h3><p>Within 24 Hours</p></div>
+</div>
+
+<form onsubmit="openEmailFromInput(event)">
+<label>Full Name</label>
+<input type="text" id="name" required>
+
+<label>Email</label>
+<input type="email" id="email" required>
+
+<label>Delivery Details</label>
+<textarea id="message" rows="5" required></textarea>
+
+<button type="submit">Submit Request</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+<p><strong>Eco-Stream Logistics</strong></p>
+<p>Email: info@ecostreamlogistics.com</p>
+</footer>
+
+<script>
+/* This function opens Gmail with the company's email in TO field */
+function openEmailFromInput(event) {
+    event.preventDefault(); // prevent normal form submission
+    
+    const userName = document.getElementById("name").value;
+    const userEmail = document.getElementById("email").value;
+    const userMessage = document.getElementById("message").value;
+
+    const companyEmail = "info@ecostreamlogistics.com";
+
+    const subject = encodeURIComponent("New Delivery Request from " + userName);
+    const body = encodeURIComponent(
+        "Full Name: " + userName + "\n" +
+        "Email: " + userEmail + "\n\n" +
+        "Delivery Details:\n" + userMessage
+    );
+
+    window.location.href =
+        `https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${companyEmail}&su=${subject}&body=${body}`;
+}
+
+/* Apple-style scroll reveal animation */
+function revealElements() {
+  const elements = document.querySelectorAll(
+    ".card, .service-card, section, .hero, .premium-content"
+  );
+  elements.forEach(element => {
+    const position = element.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+    if (position < screenHeight - 100) {
+      element.classList.add("reveal-element");
+      setTimeout(() => {
+        element.classList.add("active");
+      }, 100);
+    }
+  });
+}
+window.addEventListener("scroll", revealElements);
+window.addEventListener("load", revealElements);
+
+
+/* Apple-style scroll reveal animation */
+function revealElements() {
+  const elements = document.querySelectorAll(
+    ".card, .service-card, section, .hero, .premium-content"
+  );
+  elements.forEach(element => {
+    const position = element.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+    if (position < screenHeight - 100) {
+      element.classList.add("reveal-element");
+      setTimeout(() => {
+        element.classList.add("active");
+      }, 100);
+    }
+  });
+}
+window.addEventListener("scroll", revealElements);
+window.addEventListener("load", revealElements);
+</script>
+
+</body>
+</html>

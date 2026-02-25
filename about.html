@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Eco-Stream Logistics</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">Eco-Stream Logistics</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section style="margin-top:100px;">
+  <div class="container">
+    <h2 class="section-title">Our Mission & Vision</h2>
+
+    <div class="grid">
+      <div class="card animate glow">
+        <h3>Our Mission</h3>
+        <p>Revolutionizing logistics with sustainable electric delivery solutions.</p>
+      </div>
+
+      <div class="card animate glow">
+        <h3>Our Vision</h3>
+        <p>To lead Africa’s transition toward zero-emission logistics.</p>
+      </div>
+
+      <div class="card animate glow">
+        <h3>Our Commitment</h3>
+        <p>Innovation, reliability, safety, and environmental responsibility.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Our Growth Journey</h2>
+
+    <div class="timeline">
+      <div class="card animate">
+        <h3>2023</h3>
+        <p>Company founded with sustainability mission.</p>
+      </div>
+      <div class="card animate">
+        <h3>2024</h3>
+        <p>Fleet expansion and corporate partnerships.</p>
+      </div>
+      <div class="card animate">
+        <h3>2025</h3>
+        <p>1,000+ successful deliveries milestone achieved.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+<p><strong>Eco-Stream Logistics</strong></p>
+<p>Zero-Emission Courier Services</p>
+</footer>
+<script>
+/* Apple-style scroll reveal animation */
+
+function revealElements() {
+
+  const elements = document.querySelectorAll(
+    ".card, .service-card, section, .hero, .premium-content"
+  );
+
+  elements.forEach(element => {
+
+    const position = element.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+
+      element.classList.add("reveal-element");
+      setTimeout(() => {
+        element.classList.add("active");
+      }, 100);
+
+    }
+
+  });
+
+}
+
+window.addEventListener("scroll", revealElements);
+window.addEventListener("load", revealElements);
+</script>
+</body>
+</html>
